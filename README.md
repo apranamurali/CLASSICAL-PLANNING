@@ -1,6 +1,7 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-# Name: AVINASH K
-# Register Number:212224220016
+# Name: APARNA.M
+# Register Number:212223220008
+# Date:3-12-2026
 # AIM:
 To solve Implementation of Classical Planning Algorithm using python.
 
